@@ -16,7 +16,7 @@ class MainActivity : AppCompatActivity() {
         binding = ActivityMainBinding.inflate(layoutInflater)
         setContentView(binding.root)
 
-        // Fragment inicial
+        // Fragment inicia
         replaceFragment(HomeFragment())
 
         // Listener de navegación
